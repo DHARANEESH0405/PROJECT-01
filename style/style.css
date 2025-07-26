@@ -9,10 +9,6 @@ body {
   line-height: 1.6;
   color: #ffffff;
   background: url(../images/gym2.jpg)no-repeat center center/cover;
-  position:static;
-  height: 250vh;
-  width: 100%;
-  z-index: -1;
   opacity: 1.0;
 }
 
@@ -159,10 +155,11 @@ body {
 }
 
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .nav-links {
     flex-direction: column;
     gap: 0.5rem;
+    display: none;
   }
   .service-cards,
   .user feedback-cards {
