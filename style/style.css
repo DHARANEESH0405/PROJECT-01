@@ -78,6 +78,7 @@ body {
 .services {
   padding: 4rem 4rem;
   text-align: center;
+
 }
 .service-cards {
   display: flex;
@@ -85,6 +86,7 @@ body {
   justify-content: center;
   gap: 2rem;
   margin-top: 2rem;
+  
 }
 .card {
   background: rgba(117, 109, 109, 0.386);
@@ -92,6 +94,11 @@ body {
   width: 300px;
   border-radius: 10px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  transition-duration: 5s;
+}
+.card:hover{
+   transform: scale(0.9);
 }
 .card img {
   width: 100%;
